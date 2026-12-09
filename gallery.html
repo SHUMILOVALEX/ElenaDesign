@@ -19,39 +19,31 @@
       <span class="brand-tag">дизайнер интерьера</span>
     </a>
     <nav class="nav" id="nav">
-      <a href="services.html">Услуги</a>
-      <a href="gallery.html">Портфолио</a>
-      <a href="about.html">Обо мне</a>
-      <a href="values.html">Ценности</a>
-      <a href="reviews.html">Отзывы</a>
-      <a href="blog.html">Блог</a>
-      <a href="faq.html">FAQ</a>
-      <a href="promo.html">Акции</a>
+      <a href="services.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#services"></use></svg> Услуги</a>
+      <a href="about.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#person"></use></svg> Обо мне</a>
+      <a href="gallery.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#folder"></use></svg> Портфолио</a>
+      <a href="promo.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#tag"></use></svg> Акции</a>
     </nav>
     <div class="header-actions">
       <div class="header-social">
-        <a href="https://vk.ru/id48713235" target="_blank" rel="noopener" aria-label="VK">VK</a>
-        <a href="https://web.max.ru/138985188" target="_blank" rel="noopener" aria-label="MAX">MAX</a>
+        <a href="https://vk.ru/id48713235" target="_blank" rel="noopener" aria-label="ВКонтакте">ВК</a>
+        <a href="https://web.max.ru/138985188" target="_blank" rel="noopener" aria-label="МАХ">МАХ</a>
       </div>
-      <a class="btn btn-primary header-cta" href="https://wa.me/79191196655" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      <a class="btn btn-primary header-cta" href="services.html#estimate">Узнать стоимость под ключ</a>
     </div>
-    <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+    <button class="nav-toggle" id="navToggle" aria-controls="mobileNav" aria-label="Открыть меню" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
   <div class="mobile-nav" id="mobileNav">
-    <a href="services.html">Услуги</a>
-    <a href="gallery.html">Портфолио</a>
-    <a href="about.html">Обо мне</a>
-    <a href="values.html">Ценности</a>
-    <a href="reviews.html">Отзывы</a>
-    <a href="blog.html">Блог</a>
-    <a href="faq.html">FAQ</a>
-    <a href="promo.html">Акции</a>
-    <a class="btn btn-primary" href="https://wa.me/79191196655" target="_blank" rel="noopener">Написать в WhatsApp</a>
-    <div class="social-links" style="margin-top:6px;">
-      <a href="https://vk.ru/id48713235" target="_blank" rel="noopener" aria-label="VK">VK</a>
-      <a href="https://web.max.ru/138985188" target="_blank" rel="noopener" aria-label="MAX">MAX</a>
+    <a href="services.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#services"></use></svg> Услуги</a>
+    <a href="about.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#person"></use></svg> Обо мне</a>
+    <a href="gallery.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#folder"></use></svg> Портфолио</a>
+    <a href="promo.html"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#tag"></use></svg> Акции</a>
+    <a class="btn btn-primary" href="services.html#estimate">Узнать стоимость под ключ</a>
+    <div class="social-links">
+      <a href="https://vk.ru/id48713235" target="_blank" rel="noopener" aria-label="ВКонтакте">ВК</a>
+      <a href="https://web.max.ru/138985188" target="_blank" rel="noopener" aria-label="МАХ">МАХ</a>
     </div>
   </div>
 </header>
@@ -62,276 +54,41 @@
     <div class="container">
       <p class="breadcrumb"><a href="index.html">Главная</a> / Портфолио</p>
       <p class="eyebrow">Портфолио</p>
-      <h1>Кадры с реализованных объектов</h1>
-      <p class="lead">Фильтруйте по типу помещения и стилю, чтобы быстрее найти похожую на вашу задачу. Четыре истории с подробным описанием — на этой же странице ниже.</p>
+      <h1>Портфолио интерьерных проектов</h1>
+      <p class="lead">Жилые и коммерческие интерьеры, рабочие чертежи и фотографии с объектов.</p>
     </div>
   </section>
 
   <nav class="portfolio-nav" aria-label="Рубрики портфолио">
     <div class="container">
-      <a href="gallery.html" aria-current="page">Фотогалерея</a>
+      <a href="#featured">Коммерческие проекты</a>
+      <a href="#projects">Семейные квартиры и дома</a>
+      <a href="#photos">Фотогалерея</a>
       <a href="before-after.html">До и после</a>
-      <a href="#projects">Истории проектов</a>
+      <a href="#process">Чертежи и стройка</a>
     </div>
   </nav>
 
-  <section class="section">
+  <section class="section" id="featured" aria-labelledby="featured-title">
     <div class="container">
-
-      <div class="filter-row">
-        <div class="filter-group" data-filter-group="room">
-          <span class="filter-group-label">Помещение</span>
-          <button class="filter-btn is-active" data-filter-value="all" type="button">Все</button>
-          <button class="filter-btn" data-filter-value="hallway" type="button">Прихожая</button>
-          <button class="filter-btn" data-filter-value="closet" type="button">Гардеробная</button>
-          <button class="filter-btn" data-filter-value="kitchen" type="button">Кухня</button>
-          <button class="filter-btn" data-filter-value="living" type="button">Гостиная</button>
-          <button class="filter-btn" data-filter-value="bedroom" type="button">Спальня</button>
-          <button class="filter-btn" data-filter-value="bathroom" type="button">Ванная</button>
-          <button class="filter-btn" data-filter-value="office" type="button">Рабочее место</button>
-        </div>
-      </div>
-      <div class="filter-row">
-        <div class="filter-group" data-filter-group="style">
-          <span class="filter-group-label">Стиль</span>
-          <button class="filter-btn is-active" data-filter-value="all" type="button">Все</button>
-          <button class="filter-btn" data-filter-value="modern" type="button">Современный</button>
-          <button class="filter-btn" data-filter-value="minimalism" type="button">Минимализм</button>
-          <button class="filter-btn" data-filter-value="neoclassic" type="button">Неоклассика</button>
-        </div>
-      </div>
-
-      <div class="ba-grid">
-        <!-- ЖК «Парковый Премиум» -->
-        <article class="ba-card" data-tags="living minimalism">
-          <img src="images/gallery/parkovy-living-01.jpg" alt="Гостиная-столовая, ЖК «Парковый Премиум»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гостиная-столовая</h3>
-            <p class="ba-sub">Обеденная группа у панорамного окна</p>
-            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
+      <h2 id="featured-title"><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#building"></use></svg> Коммерческие проекты</h2>
+      <div class="portfolio-feature-grid">
+        <article class="portfolio-feature portfolio-feature--luna">
+          <a class="portfolio-feature-image" href="project-luna.html" tabindex="-1" aria-hidden="true"><img src="images/portfolio/luna-03.webp" alt="" width="1024" height="576" loading="lazy"></a>
+          <div class="portfolio-feature-copy">
+            <span class="project-tag">Минимализм</span>
+            <h3><a href="project-luna.html">Маникюрный салон «Луна»</a></h3>
+            <p class="project-summary">Салон в Омске с рабочими зонами, местом ожидания и отдельным кабинетом.</p>
+            <a class="text-link" href="project-luna.html" aria-label="Смотреть проект: Маникюрный салон «Луна»">Смотреть проект</a>
           </div>
         </article>
-        <article class="ba-card" data-tags="kitchen minimalism">
-          <img src="images/gallery/parkovy-kitchen-01.jpg" alt="Кухня в графитовых тонах, ЖК «Парковый Премиум»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Кухня</h3>
-            <p class="ba-sub">Графит, дерево и мраморный фартук</p>
-            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="bedroom office minimalism">
-          <img src="images/gallery/parkovy-bedroom-01.jpg" alt="Комната подростка со спальным местом на татами, ЖК «Парковый Премиум»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Комната подростка</h3>
-            <p class="ba-sub">Спальное место на татами и рабочая зона за перегородкой</p>
-            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="bedroom minimalism">
-          <img src="images/gallery/parkovy-bedroom-02.jpg" alt="Комната близняшек с одинаковыми зонами отдыха, ЖК «Парковый Премиум»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Комната двойняшек</h3>
-            <p class="ba-sub">Одинаковые зоны отдыха и общее рабочее место</p>
-            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="hallway minimalism">
-          <img src="images/gallery/parkovy-hallway-01.jpg" alt="Прихожая с системой хранения, ЖК «Парковый Премиум»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Прихожая</h3>
-            <p class="ba-sub">Комод, вешалка и обувница у входа</p>
-            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="living hallway minimalism">
-          <img src="images/gallery/parkovy-living-02.jpg" alt="Гостиная и прихожая с зеркалом в пол, ЖК «Парковый Премиум»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гостиная</h3>
-            <p class="ba-sub">Зеркало в пол и вид на обеденную зону</p>
-            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="closet minimalism">
-          <img src="images/gallery/parkovy-closet-01.jpg" alt="Гардеробная у лоджии, ЖК «Парковый Премиум»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гардеробная</h3>
-            <p class="ba-sub">Встроенный шкаф у выхода на лоджию</p>
-            <div class="ba-tags"><span class="tag-chip">Гардеробная</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-
-        <!-- ЖК «Равный» -->
-        <article class="ba-card" data-tags="living minimalism">
-          <img src="images/gallery/ravny-living-02.jpg" alt="Гостиная с ТВ-зоной и витриной, ЖК «Равный»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гостиная-столовая</h3>
-            <p class="ba-sub">ТВ-зона для семейных вечеров и витрина</p>
-            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="kitchen minimalism">
-          <img src="images/gallery/ravny-kitchen-01.jpg" alt="Кухня с бежевыми фасадами, ЖК «Равный»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Кухня</h3>
-            <p class="ba-sub">Бежевые фасады и мраморный фартук</p>
-            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="hallway minimalism">
-          <img src="images/gallery/ravny-hallway-01.jpg" alt="Прихожая-коридор, ЖК «Равный»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Прихожая</h3>
-            <p class="ba-sub">Светлый коридор с паркетной ёлочкой</p>
-            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="bedroom office minimalism">
-          <img src="images/gallery/ravny-bedroom-01.jpg" alt="Комната дочери-подростка с местом у окна, ЖК «Равный»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Комната подростка</h3>
-            <p class="ba-sub">Розовые акценты и подоконник для отдыха</p>
-            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="office minimalism">
-          <img src="images/gallery/ravny-office-01.jpg" alt="Рабочее место у окна в комнате подростка, ЖК «Равный»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Рабочее место</h3>
-            <p class="ba-sub">Стол у окна со шкафом для хранения</p>
-            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="bedroom minimalism">
-          <img src="images/gallery/ravny-bedroom-02.jpg" alt="Спальня подростка с зеркальным шкафом, ЖК «Равный»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Спальня</h3>
-            <p class="ba-sub">Кровать с розовыми элементами декора</p>
-            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-
-        <!-- ЖК «Мотив» -->
-        <article class="ba-card" data-tags="hallway neoclassic">
-          <img src="images/gallery/motiv-hallway-01.jpg" alt="Прихожая, ЖК «Мотив»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Прихожая</h3>
-            <p class="ba-sub">Тёмно-синие стены и консоль с подсветкой</p>
-            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="bedroom closet neoclassic">
-          <img src="images/gallery/motiv-bedroom-02.jpg" alt="Спальня с гардеробной, ЖК «Мотив»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Спальня и гардеробная</h3>
-            <p class="ba-sub">Гардеробная за стеклянными фасадами у изголовья</p>
-            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Гардеробная</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="kitchen neoclassic">
-          <img src="images/gallery/motiv-kitchen-01.jpg" alt="Кухня в тёмно-синих тонах, ЖК «Мотив»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Кухня</h3>
-            <p class="ba-sub">Глубокий синий фасад и каменный фартук</p>
-            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="kitchen neoclassic">
-          <img src="images/gallery/motiv-kitchen-02.jpg" alt="Обеденная зона у лоджии, ЖК «Мотив»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Обеденная зона</h3>
-            <p class="ba-sub">Круглый стол у выхода на лоджию</p>
-            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="bathroom neoclassic">
-          <img src="images/gallery/motiv-bathroom-01.jpg" alt="Санузел в тёмных тонах, ЖК «Мотив»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Санузел</h3>
-            <p class="ba-sub">Графит и мрамор, душевая с перегородкой</p>
-            <div class="ba-tags"><span class="tag-chip">Ванная</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="bathroom neoclassic">
-          <img src="images/gallery/motiv-bathroom-02.jpg" alt="Санузел с деревянной стеной, ЖК «Мотив»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Санузел</h3>
-            <p class="ba-sub">Круглое зеркало с подсветкой и рейка на стене</p>
-            <div class="ba-tags"><span class="tag-chip">Ванная</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-
-        <!-- L Town «Да Винчи» -->
-        <article class="ba-card" data-tags="living minimalism">
-          <img src="images/gallery/davinci-living-02.jpg" alt="Гостиная, портал с натуральным камнем, L Town «Да Винчи»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гостиная</h3>
-            <p class="ba-sub">Портал из натурального камня и кварцита</p>
-            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="living minimalism">
-          <img src="images/gallery/davinci-living-03.jpg" alt="Гостиная у камина со светильниками, L Town «Да Винчи»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гостиная</h3>
-            <p class="ba-sub">Каминная зона, дерево и подвесные светильники</p>
-            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="living minimalism">
-          <img src="images/gallery/davinci-living-04.jpg" alt="Гостиная, зона отдыха у камина, L Town «Да Винчи»" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гостиная</h3>
-            <p class="ba-sub">Мягкая зона отдыха у камина</p>
-            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
-          </div>
-        </article>
-
-        <article class="ba-card" data-tags="hallway neoclassic">
-          <img src="images/gallery/project-01.jpg" alt="Прихожая с системой хранения, реализованный проект" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Прихожая</h3>
-            <p class="ba-sub">Встроенные шкафы и консоль с зеркалом</p>
-            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="closet neoclassic">
-          <img src="images/gallery/project-02.jpg" alt="Угловая гардеробная, реализованный проект" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гардеробная</h3>
-            <p class="ba-sub">Угловая система хранения от пола до потолка</p>
-            <div class="ba-tags"><span class="tag-chip">Гардеробная</span><span class="tag-chip">Неоклассика</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="kitchen living modern">
-          <img src="images/gallery/project-03.jpg" alt="Кухня-гостиная с зоной отдыха, реализованный проект" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Кухня-гостиная</h3>
-            <p class="ba-sub">Остров, обеденная зона и мягкая зона отдыха</p>
-            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Гостиная</span><span class="tag-chip">Современный</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="kitchen modern">
-          <img src="images/gallery/project-04.jpg" alt="Кухня с обеденной зоной, реализованный проект" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Кухня</h3>
-            <p class="ba-sub">Кухонный остров с интегрированной подсветкой</p>
-            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Современный</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="living modern">
-          <img src="images/gallery/project-07.jpg" alt="Гостиная с ТВ-зоной и витриной, реализованный проект" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Гостиная</h3>
-            <p class="ba-sub">ТВ-зона и витрина для посуды и декора</p>
-            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Современный</span></div>
-          </div>
-        </article>
-        <article class="ba-card" data-tags="office modern">
-          <img src="images/gallery/project-08.jpg" alt="Рабочее место у окна, реализованный проект" loading="lazy">
-          <div class="ba-card-body">
-            <h3>Рабочее место</h3>
-            <p class="ba-sub">Компактный кабинет у окна с витриной рядом</p>
-            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Современный</span></div>
+        <article class="portfolio-feature portfolio-feature--lesoparkovaya">
+          <a class="portfolio-feature-image" href="project-lesoparkovaya.html" tabindex="-1" aria-hidden="true"><img src="images/portfolio/office-03.webp" alt="" width="1600" height="1086" loading="lazy"></a>
+          <div class="portfolio-feature-copy">
+            <span class="project-tag">Минимализм</span>
+            <h3><a href="project-lesoparkovaya.html">Офис на Лесопарковой</a></h3>
+            <p class="project-summary">Эскизы кабинетов, рабочие чертежи и фотографии с объекта.</p>
+            <a class="text-link" href="project-lesoparkovaya.html" aria-label="Смотреть проект: Офис на Лесопарковой">Смотреть проект</a>
           </div>
         </article>
       </div>
@@ -341,16 +98,51 @@
   <section class="section section-alt" id="projects">
     <div class="container">
       <p class="eyebrow center">Истории проектов</p>
-      <h2 class="center">Четыре семьи — четыре разные задачи</h2>
+      <h2 class="center"><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#home"></use></svg> Семейные квартиры и дома</h2>
+      <div class="portfolio-grid">
 
-      <div class="portfolio-grid" style="margin-top:44px;">
+        <article class="project-card project-card--nice" data-project="nice">
+          <div class="project-card-top project-card-top--with-photo">
+            <div>
+              <span class="project-tag">Авангард</span>
+              <h3>Квартира в Ницце</h3>
+            </div>
+            <img src="images/portfolio/nice-01.webp" alt="Спальня с ванной за стеклянной перегородкой" width="1537" height="865" loading="lazy">
+          </div>
+          <p class="project-summary">Спальная зона и ванна в одном помещении.</p>
+          <div class="project-actions">
+            <button class="text-link project-toggle" type="button" aria-expanded="false">Подробнее о проекте →</button>
+            <a class="text-link" href="project-nice.html#visuals">Смотреть фотографии →</a>
+          </div>
+          <div class="project-details">
+            <p>В проекте предложены три варианта планировки и отдельная схема размещения светильников.</p>
+          </div>
+        </article>
+
+        <article class="project-card project-card--dovatora" data-project="dovatora">
+          <div class="project-card-top project-card-top--with-photo">
+            <div>
+              <span class="project-tag">Романтизм · Органик модерн</span>
+              <h3>Квартира на Доватора, 46А</h3>
+            </div>
+            <img src="images/portfolio/organic-01.webp" alt="Бежевая гостиная с плетёными светильниками" width="1800" height="1350" loading="lazy">
+          </div>
+          <p class="project-summary">Два варианта интерьера и фотографии с этапа ремонта.</p>
+          <div class="project-actions">
+            <button class="text-link project-toggle" type="button" aria-expanded="false">Подробнее о проекте →</button>
+            <a class="text-link" href="project-dovatora.html#visuals">Смотреть фотографии →</a>
+          </div>
+          <div class="project-details">
+            <p>Первый вариант — романтизм с голубыми акцентами. Второй — органик модерн с бежевой палитрой и мягкими формами.</p>
+          </div>
+        </article>
 
         <article class="project-card project-card--parkovy" data-project="parkovy">
           <div class="project-card-top project-card-top--with-photo">
             <div>
               <span class="project-tag">Эко, минимализм</span>
               <h3>ЖК «Парковый Премиум»</h3>
-              <p class="project-meta">Челябинск · 2023 · 85 м²</p>
+              <p class="project-meta">85 м²</p>
             </div>
             <img src="images/project-parkovy.jpg" alt="ЖК «Парковый Премиум» — спальня, реализованный проект" loading="lazy">
           </div>
@@ -376,7 +168,7 @@
             <div>
               <span class="project-tag">Минимализм</span>
               <h3>ЖК «Равный»</h3>
-              <p class="project-meta">Челябинск · 2025 · 87,25 м²</p>
+              <p class="project-meta">87,25 м²</p>
             </div>
             <img src="images/project-ravny.jpg" alt="ЖК «Равный» — гостиная-столовая, реализованный проект" loading="lazy">
           </div>
@@ -401,7 +193,7 @@
             <div>
               <span class="project-tag">Неоклассика</span>
               <h3>ЖК «Мотив»</h3>
-              <p class="project-meta">Челябинск · 2024 · 42 м²</p>
+              <p class="project-meta">42 м²</p>
             </div>
             <img src="images/project-motiv.jpg" alt="ЖК «Мотив» — спальня, реализованный проект" loading="lazy">
           </div>
@@ -429,7 +221,7 @@
             <div>
               <span class="project-tag">Эко, минимализм</span>
               <h3>L Town «Да Винчи»</h3>
-              <p class="project-meta">Челябинск · 2025 · 127,45 м²</p>
+              <p class="project-meta">127,45 м²</p>
             </div>
             <img src="images/project-davinci.jpg" alt="L Town «Да Винчи» — гостиная, реализованный проект" loading="lazy">
           </div>
@@ -455,10 +247,566 @@
     </div>
   </section>
 
+  <section class="section section-alt" id="process" aria-labelledby="process-title">
+    <div class="container">
+      <h2 id="process-title"><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#plan"></use></svg> Чертежи и стройка</h2>
+      <p class="section-lead">Рабочая документация и кадры с объектов на разных этапах ремонта.</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#plan"></use></svg> Рабочие чертежи</h3>
+          <p>Планы, схемы освещения и развёртки. Можно переключаться между офисом и квартирой в Ницце.</p>
+          <a class="text-link" href="project-lesoparkovaya.html#drawings">Смотреть и листать чертежи</a>
+        </article>
+        <article class="card">
+          <h3><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#building"></use></svg> Отделка офиса</h3>
+          <p>Потолок, освещение и рабочие помещения на этапе отделки.</p>
+          <a class="text-link" href="project-lesoparkovaya.html#construction">Смотреть фото с объекта</a>
+        </article>
+        <article class="card">
+          <h3><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#home"></use></svg> Ремонт квартиры</h3>
+          <p>Квартира на Доватора до отделки и во время черновых работ.</p>
+          <a class="text-link" href="project-dovatora.html#construction">Смотреть фотографии ремонта</a>
+        </article>
+      </div>
+      <article class="card process-video" id="video" aria-labelledby="process-video-title">
+        <div>
+          <h3 id="process-video-title"><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#video"></use></svg> Видео с объекта</h3>
+          <p class="project-meta">Челябинск, ул. Труда, 167</p>
+          <p>Короткий обзор небольшого объекта после отделки. В ролике можно увидеть здание, виды из окон и помещения до полной меблировки.</p>
+          <p>Другие обзоры Елена публикует во ВКонтакте и МАХ.</p>
+          <div class="page-actions">
+            <a class="btn btn-outline" href="https://vk.ru/id48713235" target="_blank" rel="noopener">ВКонтакте</a>
+            <a class="btn btn-outline" href="https://web.max.ru/138985188" target="_blank" rel="noopener">МАХ</a>
+          </div>
+        </div>
+        <video controls playsinline preload="none" width="540" height="960" poster="images/portfolio/interior-finishes-poster.webp" aria-label="Видеообзор объекта после отделки">
+          <source src="videos/interior-finishes.mp4" type="video/mp4">
+          <a href="videos/interior-finishes.mp4">Открыть видео MP4</a>
+        </video>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="photos" aria-labelledby="photos-title">
+    <div class="container">
+      <h2 id="photos-title"><svg class="heading-icon" aria-hidden="true" focusable="false"><use href="images/section-icons.svg#photo"></use></svg> Фотогалерея</h2>
+      <div class="filter-row">
+        <div class="filter-group" data-filter-group="room">
+          <span class="filter-group-label">Помещение</span>
+          <button class="filter-btn is-active" data-filter-value="all" type="button">Все</button>
+          <button class="filter-btn" data-filter-value="hallway" type="button">Прихожая</button>
+          <button class="filter-btn" data-filter-value="closet" type="button">Гардеробная</button>
+          <button class="filter-btn" data-filter-value="kitchen" type="button">Кухня</button>
+          <button class="filter-btn" data-filter-value="living" type="button">Гостиная</button>
+          <button class="filter-btn" data-filter-value="bedroom" type="button">Спальня</button>
+          <button class="filter-btn" data-filter-value="bathroom" type="button">Ванная</button>
+          <button class="filter-btn" data-filter-value="office" type="button">Рабочее место</button>
+          <button class="filter-btn" data-filter-value="salon" type="button">Салон</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-group" data-filter-group="style">
+          <span class="filter-group-label">Стиль</span>
+          <button class="filter-btn is-active" data-filter-value="all" type="button">Все</button>
+          <button class="filter-btn" data-filter-value="modern" type="button">Современный</button>
+          <button class="filter-btn" data-filter-value="minimalism" type="button">Минимализм</button>
+          <button class="filter-btn" data-filter-value="neoclassic" type="button">Неоклассика</button>
+          <button class="filter-btn" data-filter-value="avant-garde" type="button">Авангард</button>
+          <button class="filter-btn" data-filter-value="romanticism" type="button">Романтизм</button>
+          <button class="filter-btn" data-filter-value="organic-modern" type="button">Органик модерн</button>
+        </div>
+      </div>
+
+      <p class="gallery-empty" id="galleryEmpty" role="status" hidden>По этому сочетанию фильтров нет кадров.</p>
+      <div class="ba-grid" data-media-gallery>
+        <article class="ba-card" data-tags="bedroom bathroom avant-garde">
+          <a class="gallery-photo-link" href="images/portfolio/nice-01.webp" data-caption="Квартира в Ницце — Вид на кровать и зону ванны"><img src="images/portfolio/nice-01.webp" alt="Вид на кровать и зону ванны" width="1537" height="865" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Вид на кровать и зону ванны</h3>
+            <p class="ba-sub">Квартира в Ницце</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Ванная</span><span class="tag-chip">Авангард</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom avant-garde">
+          <a class="gallery-photo-link" href="images/portfolio/nice-02.webp" data-caption="Квартира в Ницце — Вид на кровать со стороны окна"><img src="images/portfolio/nice-02.webp" alt="Вид на кровать со стороны окна" width="1536" height="859" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Вид на кровать со стороны окна</h3>
+            <p class="ba-sub">Квартира в Ницце</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Авангард</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom avant-garde">
+          <a class="gallery-photo-link" href="images/portfolio/nice-03.webp" data-caption="Квартира в Ницце — Интерьер со стороны спальной зоны"><img src="images/portfolio/nice-03.webp" alt="Интерьер со стороны спальной зоны" width="1536" height="860" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Интерьер со стороны спальной зоны</h3>
+            <p class="ba-sub">Квартира в Ницце</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Авангард</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom bathroom avant-garde">
+          <a class="gallery-photo-link" href="images/portfolio/nice-04.webp" data-caption="Квартира в Ницце — Ванна и кровать в одном помещении"><img src="images/portfolio/nice-04.webp" alt="Ванна и кровать в одном помещении" width="1536" height="865" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Ванна и кровать в одном помещении</h3>
+            <p class="ba-sub">Квартира в Ницце</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Ванная</span><span class="tag-chip">Авангард</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom bathroom avant-garde">
+          <a class="gallery-photo-link" href="images/portfolio/nice-05.webp" data-caption="Квартира в Ницце — Вид из комнаты в сторону окон"><img src="images/portfolio/nice-05.webp" alt="Вид из комнаты в сторону окон" width="1536" height="864" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Вид из комнаты в сторону окон</h3>
+            <p class="ba-sub">Квартира в Ницце</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Ванная</span><span class="tag-chip">Авангард</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living kitchen romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-01.webp" data-caption="Квартира на Доватора — Кухня-гостиная со светлым диваном"><img src="images/portfolio/dovatora-01.webp" alt="Кухня-гостиная со светлым диваном" width="1800" height="1350" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня-гостиная со светлым диваном</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Кухня</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living kitchen romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-02.webp" data-caption="Квартира на Доватора — Кухня и телевизионная зона"><img src="images/portfolio/dovatora-02.webp" alt="Кухня и телевизионная зона" width="1600" height="1200" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня и телевизионная зона</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Кухня</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-03.webp" data-caption="Квартира на Доватора — Гостиная с голубым акцентом"><img src="images/portfolio/dovatora-03.webp" alt="Гостиная с голубым акцентом" width="1800" height="1013" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная с голубым акцентом</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bathroom romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-04.webp" data-caption="Квартира на Доватора — Санузел с круглым зеркалом"><img src="images/portfolio/dovatora-04.webp" alt="Санузел с круглым зеркалом" width="1125" height="1500" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Санузел с круглым зеркалом</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Ванная</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bathroom romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-05.webp" data-caption="Квартира на Доватора — Душевая зона"><img src="images/portfolio/dovatora-05.webp" alt="Душевая зона" width="1800" height="1390" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Душевая зона</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Ванная</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bathroom romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-06.webp" data-caption="Квартира на Доватора — Хозяйственная зона в санузле"><img src="images/portfolio/dovatora-06.webp" alt="Хозяйственная зона в санузле" width="1800" height="1350" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Хозяйственная зона в санузле</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Ванная</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-07.webp" data-caption="Квартира на Доватора — Спальня с акцентной стеной"><img src="images/portfolio/dovatora-07.webp" alt="Спальня с акцентной стеной" width="1500" height="1500" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Спальня с акцентной стеной</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-08.webp" data-caption="Квартира на Доватора — Спальня со встроенным хранением"><img src="images/portfolio/dovatora-08.webp" alt="Спальня со встроенным хранением" width="1600" height="1200" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Спальня со встроенным хранением</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-09.webp" data-caption="Квартира на Доватора — Спальня с тёмно-синей стеной"><img src="images/portfolio/dovatora-09.webp" alt="Спальня с тёмно-синей стеной" width="1600" height="1200" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Спальня с тёмно-синей стеной</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="office romanticism">
+          <a class="gallery-photo-link" href="images/portfolio/dovatora-10.webp" data-caption="Квартира на Доватора — Лоджия с рабочей зоной"><img src="images/portfolio/dovatora-10.webp" alt="Лоджия с рабочей зоной" width="1125" height="1500" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Лоджия с рабочей зоной</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Романтизм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living kitchen organic-modern">
+          <a class="gallery-photo-link" href="images/portfolio/organic-01.webp" data-caption="Квартира на Доватора — Кухня-гостиная с обеденной зоной"><img src="images/portfolio/organic-01.webp" alt="Кухня-гостиная с обеденной зоной" width="1800" height="1350" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня-гостиная с обеденной зоной</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Кухня</span><span class="tag-chip">Органик модерн</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living organic-modern">
+          <a class="gallery-photo-link" href="images/portfolio/organic-02.webp" data-caption="Квартира на Доватора — Гостиная с округлым диваном и креслом"><img src="images/portfolio/organic-02.webp" alt="Гостиная с округлым диваном и креслом" width="1800" height="1350" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная с округлым диваном и креслом</h3>
+            <p class="ba-sub">Квартира на Доватора</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Органик модерн</span></div>
+          </div>
+        </article>
+        <!-- ЖК «Парковый Премиум» -->
+        <article class="ba-card" data-tags="living minimalism">
+          <a class="gallery-photo-link" href="images/gallery/parkovy-living-01.jpg"><img src="images/gallery/parkovy-living-01.jpg" alt="Гостиная-столовая, ЖК «Парковый Премиум»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная-столовая</h3>
+            <p class="ba-sub">Обеденная группа у панорамного окна</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="kitchen minimalism">
+          <a class="gallery-photo-link" href="images/gallery/parkovy-kitchen-01.jpg"><img src="images/gallery/parkovy-kitchen-01.jpg" alt="Кухня в графитовых тонах, ЖК «Парковый Премиум»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня</h3>
+            <p class="ba-sub">Графит, дерево и мраморный фартук</p>
+            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom office minimalism">
+          <a class="gallery-photo-link" href="images/gallery/parkovy-bedroom-01.jpg"><img src="images/gallery/parkovy-bedroom-01.jpg" alt="Комната подростка со спальным местом на татами, ЖК «Парковый Премиум»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Комната подростка</h3>
+            <p class="ba-sub">Спальное место на татами и рабочая зона за перегородкой</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom minimalism">
+          <a class="gallery-photo-link" href="images/gallery/parkovy-bedroom-02.jpg"><img src="images/gallery/parkovy-bedroom-02.jpg" alt="Комната близняшек с одинаковыми зонами отдыха, ЖК «Парковый Премиум»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Комната двойняшек</h3>
+            <p class="ba-sub">Одинаковые зоны отдыха и общее рабочее место</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="hallway minimalism">
+          <a class="gallery-photo-link" href="images/gallery/parkovy-hallway-01.jpg"><img src="images/gallery/parkovy-hallway-01.jpg" alt="Прихожая с системой хранения, ЖК «Парковый Премиум»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Прихожая</h3>
+            <p class="ba-sub">Комод, вешалка и обувница у входа</p>
+            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living hallway minimalism">
+          <a class="gallery-photo-link" href="images/gallery/parkovy-living-02.jpg"><img src="images/gallery/parkovy-living-02.jpg" alt="Гостиная и прихожая с зеркалом в пол, ЖК «Парковый Премиум»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная</h3>
+            <p class="ba-sub">Зеркало в пол и вид на обеденную зону</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="closet minimalism">
+          <a class="gallery-photo-link" href="images/gallery/parkovy-closet-01.jpg"><img src="images/gallery/parkovy-closet-01.jpg" alt="Гардеробная у лоджии, ЖК «Парковый Премиум»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гардеробная</h3>
+            <p class="ba-sub">Встроенный шкаф у выхода на лоджию</p>
+            <div class="ba-tags"><span class="tag-chip">Гардеробная</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+
+        <!-- ЖК «Равный» -->
+        <article class="ba-card" data-tags="living minimalism">
+          <a class="gallery-photo-link" href="images/gallery/ravny-living-02.jpg"><img src="images/gallery/ravny-living-02.jpg" alt="Гостиная с ТВ-зоной и витриной, ЖК «Равный»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная-столовая</h3>
+            <p class="ba-sub">ТВ-зона для семейных вечеров и витрина</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="kitchen minimalism">
+          <a class="gallery-photo-link" href="images/gallery/ravny-kitchen-01.jpg"><img src="images/gallery/ravny-kitchen-01.jpg" alt="Кухня с бежевыми фасадами, ЖК «Равный»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня</h3>
+            <p class="ba-sub">Бежевые фасады и мраморный фартук</p>
+            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="hallway minimalism">
+          <a class="gallery-photo-link" href="images/gallery/ravny-hallway-01.jpg"><img src="images/gallery/ravny-hallway-01.jpg" alt="Прихожая-коридор, ЖК «Равный»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Прихожая</h3>
+            <p class="ba-sub">Светлый коридор с паркетной ёлочкой</p>
+            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom office minimalism">
+          <a class="gallery-photo-link" href="images/gallery/ravny-bedroom-01.jpg"><img src="images/gallery/ravny-bedroom-01.jpg" alt="Комната дочери-подростка с местом у окна, ЖК «Равный»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Комната подростка</h3>
+            <p class="ba-sub">Розовые акценты и подоконник для отдыха</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="office minimalism">
+          <a class="gallery-photo-link" href="images/gallery/ravny-office-01.jpg"><img src="images/gallery/ravny-office-01.jpg" alt="Рабочее место у окна в комнате подростка, ЖК «Равный»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Рабочее место</h3>
+            <p class="ba-sub">Стол у окна со шкафом для хранения</p>
+            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom minimalism">
+          <a class="gallery-photo-link" href="images/gallery/ravny-bedroom-02.jpg"><img src="images/gallery/ravny-bedroom-02.jpg" alt="Спальня подростка с зеркальным шкафом, ЖК «Равный»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Спальня</h3>
+            <p class="ba-sub">Кровать с розовыми элементами декора</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+
+        <!-- ЖК «Мотив» -->
+        <article class="ba-card" data-tags="hallway neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/motiv-hallway-01.jpg"><img src="images/gallery/motiv-hallway-01.jpg" alt="Прихожая, ЖК «Мотив»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Прихожая</h3>
+            <p class="ba-sub">Тёмно-синие стены и консоль с подсветкой</p>
+            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bedroom closet neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/motiv-bedroom-02.jpg"><img src="images/gallery/motiv-bedroom-02.jpg" alt="Спальня с гардеробной, ЖК «Мотив»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Спальня и гардеробная</h3>
+            <p class="ba-sub">Гардеробная за стеклянными фасадами у изголовья</p>
+            <div class="ba-tags"><span class="tag-chip">Спальня</span><span class="tag-chip">Гардеробная</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="kitchen neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/motiv-kitchen-01.jpg"><img src="images/gallery/motiv-kitchen-01.jpg" alt="Кухня в тёмно-синих тонах, ЖК «Мотив»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня</h3>
+            <p class="ba-sub">Глубокий синий фасад и каменный фартук</p>
+            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="kitchen neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/motiv-kitchen-02.jpg"><img src="images/gallery/motiv-kitchen-02.jpg" alt="Обеденная зона у лоджии, ЖК «Мотив»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Обеденная зона</h3>
+            <p class="ba-sub">Круглый стол у выхода на лоджию</p>
+            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bathroom neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/motiv-bathroom-01.jpg"><img src="images/gallery/motiv-bathroom-01.jpg" alt="Санузел в тёмных тонах, ЖК «Мотив»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Санузел</h3>
+            <p class="ba-sub">Графит и мрамор, душевая с перегородкой</p>
+            <div class="ba-tags"><span class="tag-chip">Ванная</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="bathroom neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/motiv-bathroom-02.jpg"><img src="images/gallery/motiv-bathroom-02.jpg" alt="Санузел с деревянной стеной, ЖК «Мотив»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Санузел</h3>
+            <p class="ba-sub">Круглое зеркало с подсветкой и рейка на стене</p>
+            <div class="ba-tags"><span class="tag-chip">Ванная</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+
+        <!-- L Town «Да Винчи» -->
+        <article class="ba-card" data-tags="living minimalism">
+          <a class="gallery-photo-link" href="images/gallery/davinci-living-02.jpg"><img src="images/gallery/davinci-living-02.jpg" alt="Гостиная, портал с натуральным камнем, L Town «Да Винчи»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная</h3>
+            <p class="ba-sub">Портал из натурального камня и кварцита</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living minimalism">
+          <a class="gallery-photo-link" href="images/gallery/davinci-living-03.jpg"><img src="images/gallery/davinci-living-03.jpg" alt="Гостиная у камина со светильниками, L Town «Да Винчи»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная</h3>
+            <p class="ba-sub">Каминная зона, дерево и подвесные светильники</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living minimalism">
+          <a class="gallery-photo-link" href="images/gallery/davinci-living-04.jpg"><img src="images/gallery/davinci-living-04.jpg" alt="Гостиная, зона отдыха у камина, L Town «Да Винчи»" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная</h3>
+            <p class="ba-sub">Мягкая зона отдыха у камина</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+
+        <article class="ba-card" data-tags="hallway neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/project-01.jpg"><img src="images/gallery/project-01.jpg" alt="Прихожая с системой хранения, реализованный проект" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Прихожая</h3>
+            <p class="ba-sub">Встроенные шкафы и консоль с зеркалом</p>
+            <div class="ba-tags"><span class="tag-chip">Прихожая</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="closet neoclassic">
+          <a class="gallery-photo-link" href="images/gallery/project-02.jpg"><img src="images/gallery/project-02.jpg" alt="Угловая гардеробная, реализованный проект" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гардеробная</h3>
+            <p class="ba-sub">Угловая система хранения от пола до потолка</p>
+            <div class="ba-tags"><span class="tag-chip">Гардеробная</span><span class="tag-chip">Неоклассика</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="kitchen living modern">
+          <a class="gallery-photo-link" href="images/gallery/project-03.jpg"><img src="images/gallery/project-03.jpg" alt="Кухня-гостиная с зоной отдыха, реализованный проект" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня-гостиная</h3>
+            <p class="ba-sub">Остров, обеденная зона и мягкая зона отдыха</p>
+            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Гостиная</span><span class="tag-chip">Современный</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="kitchen modern">
+          <a class="gallery-photo-link" href="images/gallery/project-04.jpg"><img src="images/gallery/project-04.jpg" alt="Кухня с обеденной зоной, реализованный проект" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кухня</h3>
+            <p class="ba-sub">Кухонный остров с интегрированной подсветкой</p>
+            <div class="ba-tags"><span class="tag-chip">Кухня</span><span class="tag-chip">Современный</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="living modern">
+          <a class="gallery-photo-link" href="images/gallery/project-07.jpg"><img src="images/gallery/project-07.jpg" alt="Гостиная с ТВ-зоной и витриной, реализованный проект" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Гостиная</h3>
+            <p class="ba-sub">ТВ-зона и витрина для посуды и декора</p>
+            <div class="ba-tags"><span class="tag-chip">Гостиная</span><span class="tag-chip">Современный</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="office modern">
+          <a class="gallery-photo-link" href="images/gallery/project-08.jpg"><img src="images/gallery/project-08.jpg" alt="Рабочее место у окна, реализованный проект" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Рабочее место</h3>
+            <p class="ba-sub">Компактный кабинет у окна с витриной рядом</p>
+            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Современный</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-01.webp" data-caption="Маникюрный салон «Луна» — Зал с маникюрными столами и креслами"><img src="images/portfolio/luna-01.webp" alt="Зал с маникюрными столами и креслами" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Зал с маникюрными столами и креслами</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-02.webp" data-caption="Маникюрный салон «Луна» — Общий вид зала"><img src="images/portfolio/luna-02.webp" alt="Общий вид зала" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Общий вид зала</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-03.webp" data-caption="Маникюрный салон «Луна» — Рабочая зона салона"><img src="images/portfolio/luna-03.webp" alt="Рабочая зона салона" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Рабочая зона салона</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-04.webp" data-caption="Маникюрный салон «Луна» — Диван в зоне ожидания"><img src="images/portfolio/luna-04.webp" alt="Диван в зоне ожидания" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Диван в зоне ожидания</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-05.webp" data-caption="Маникюрный салон «Луна» — Коридор и место ожидания"><img src="images/portfolio/luna-05.webp" alt="Коридор и место ожидания" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Коридор и место ожидания</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-06.webp" data-caption="Маникюрный салон «Луна» — Кабинет с креслом у окна"><img src="images/portfolio/luna-06.webp" alt="Кабинет с креслом у окна" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кабинет с креслом у окна</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-07.webp" data-caption="Маникюрный салон «Луна» — Кабинет с перегородками"><img src="images/portfolio/luna-07.webp" alt="Кабинет с перегородками" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кабинет с перегородками</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-08.webp" data-caption="Маникюрный салон «Луна» — Круглое зеркало и вход в кабинет"><img src="images/portfolio/luna-08.webp" alt="Круглое зеркало и вход в кабинет" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Круглое зеркало и вход в кабинет</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-09.webp" data-caption="Маникюрный салон «Луна» — Кабинет с кушеткой и умывальником"><img src="images/portfolio/luna-09.webp" alt="Кабинет с кушеткой и умывальником" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кабинет с кушеткой и умывальником</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-10.webp" data-caption="Маникюрный салон «Луна» — Кабинет с белой мебелью"><img src="images/portfolio/luna-10.webp" alt="Кабинет с белой мебелью" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кабинет с белой мебелью</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="salon minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/luna-11.webp" data-caption="Маникюрный салон «Луна» — Кушетка и шкаф для хранения"><img src="images/portfolio/luna-11.webp" alt="Кушетка и шкаф для хранения" width="1024" height="576" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кушетка и шкаф для хранения</h3>
+            <p class="ba-sub">Маникюрный салон «Луна»</p>
+            <div class="ba-tags"><span class="tag-chip">Салон</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="office minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/office-01.webp" data-caption="Офис на Лесопарковой — Кабинет при дневном освещении"><img src="images/portfolio/office-01.webp" alt="Кабинет при дневном освещении" width="1800" height="1350" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кабинет при дневном освещении</h3>
+            <p class="ba-sub">Офис на Лесопарковой</p>
+            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="office minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/office-02.webp" data-caption="Офис на Лесопарковой — Вечерний вариант освещения"><img src="images/portfolio/office-02.webp" alt="Вечерний вариант освещения" width="1600" height="1086" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Вечерний вариант освещения</h3>
+            <p class="ba-sub">Офис на Лесопарковой</p>
+            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+        <article class="ba-card" data-tags="office minimalism">
+          <a class="gallery-photo-link" href="images/portfolio/office-03.webp" data-caption="Офис на Лесопарковой — Кабинет с другого ракурса"><img src="images/portfolio/office-03.webp" alt="Кабинет с другого ракурса" width="1600" height="1086" loading="lazy"></a>
+          <div class="ba-card-body">
+            <h3>Кабинет с другого ракурса</h3>
+            <p class="ba-sub">Офис на Лесопарковой</p>
+            <div class="ba-tags"><span class="tag-chip">Рабочее место</span><span class="tag-chip">Минимализм</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="cta-banner">
     <div class="container">
       <h2>Хотите похожий результат?<br>Обсудим ваш проект</h2>
-      <a class="btn btn-primary" href="https://wa.me/79191196655" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      <a class="btn btn-primary" href="https://web.max.ru/138985188" target="_blank" rel="noopener">Написать в МАХ</a>
     </div>
   </section>
 
@@ -468,37 +816,24 @@
   <div class="container footer-grid">
     <div class="footer-brand">
       <span class="brand-name">Елена Галактионова</span>
-      <p>Дизайнер интерьера в Челябинске. Квартиры, дома, офисы —
-        от планировки до фотореалистичной визуализации.</p>
-      <div class="social-links">
-        <a href="https://wa.me/79191196655" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
-        <a href="https://vk.ru/id48713235" target="_blank" rel="noopener" aria-label="VK">VK</a>
-        <a href="https://web.max.ru/138985188" target="_blank" rel="noopener" aria-label="MAX">MAX</a>
-      </div>
+      <p>Дизайн интерьера квартир, домов и коммерческих помещений. Для других городов работаю удалённо по вашим замерам.</p>
     </div>
     <div class="footer-col">
       <h4>Навигация</h4>
       <a href="services.html">Услуги</a>
-      <a href="gallery.html">Портфолио</a>
       <a href="about.html">Обо мне</a>
-      <a href="values.html">Ценности</a>
-    </div>
-    <div class="footer-col">
-      <h4>Информация</h4>
-      <a href="reviews.html">Отзывы</a>
-      <a href="blog.html">Блог</a>
-      <a href="faq.html">FAQ</a>
+      <a href="gallery.html">Портфолио</a>
       <a href="promo.html">Акции</a>
     </div>
     <div class="footer-col">
       <h4>Контакты</h4>
       <a href="tel:+79191196655">+7 919 119 66 55</a>
-      <a href="https://wa.me/79191196655" target="_blank" rel="noopener">Написать в WhatsApp</a>
-      <span class="footer-city">г. Челябинск</span>
+      <a href="https://vk.ru/id48713235" target="_blank" rel="noopener">ВКонтакте</a>
+      <a href="https://web.max.ru/138985188" target="_blank" rel="noopener">МАХ</a>
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>© 2026 Елена Галактионова. Дизайн интерьера.</p>
+    <p>© Елена Галактионова. Дизайн интерьера.</p>
   </div>
 </footer>
 
