@@ -326,6 +326,7 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
 
 /* Services */
 .services { padding: 90px 0; }
+.services-all { margin-top: 36px; }
 .services-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1106,6 +1107,14 @@ body:has(.media-dialog[open]) { overflow: hidden; }
   .project-media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
+  .home-main > section { padding-block: 32px; }
+  .home-main .hero { padding-block-start: 24px; }
+  .home-main .about-grid { gap: 24px; }
+  .home-main .hero-actions { margin-bottom: 24px; }
+  .home-main .services-grid,
+  .home-main .portfolio-feature-grid { margin-top: 20px; }
+  .home-main .family-projects-title { margin-top: 32px; }
+  .home-main .services-all { margin: 20px auto 0; }
   .footer-grid, .portfolio-feature-grid, .estimate-grid { grid-template-columns: 1fr; }
   .process-video { grid-template-columns: 1fr; }
   .process-video video { max-width: 260px; justify-self: center; }
