@@ -1099,8 +1099,8 @@ body:has(.media-dialog[open]) { overflow: hidden; }
 
 @media (max-width: 960px) {
   .hero-grid:has(.hero-media--interior) { grid-template-columns: 1fr; gap: 26px; }
-  .hero-media--interior { order: 0; }
   .hero-media--interior img { aspect-ratio: 16 / 10; }
+  .about .about-media { order: 1; }
   .project-intro-grid { grid-template-columns: 1fr; gap: 24px; }
   .project-intro-grid img { aspect-ratio: 16 / 10; }
   .project-media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
